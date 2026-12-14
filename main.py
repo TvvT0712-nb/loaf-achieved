@@ -18,6 +18,10 @@ HAT = True
 SQUINT = True
 
 
+def canvas_size():
+    return W, H
+
+
 def lerp(a, b, t):
     return tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3))
 
