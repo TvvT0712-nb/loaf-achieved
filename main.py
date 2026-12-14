@@ -1,6 +1,6 @@
 import math,os,random,struct,zlib
 W=H=1024
-def canvas_size(): return W,H
+def canvas_size(): return (W,H)
 class C:
  def __init__(s):
   s.b=bytearray(W*H*3)
